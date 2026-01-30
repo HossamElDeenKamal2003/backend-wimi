@@ -1,0 +1,6 @@
+*.html linguist-language=JavaScript
+*.ejs linguist-language=JavaScript
+*.hbs linguist-language=JavaScript
+*.njk linguist-language=JavaScript
+*.js linguist-language=JavaScript
+src/** linguist-language=JavaScript
